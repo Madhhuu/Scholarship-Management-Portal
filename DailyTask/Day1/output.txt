@@ -1,0 +1,78 @@
+# Day 1 Output
+
+## Java Platform Basics
+
+### Compilation
+
+Command used:
+
+```bash
+javac PlatformInfo.java
+```
+
+The Java source file was successfully compiled into:
+
+```text
+PlatformInfo.class
+```
+
+### Program Execution
+
+Command:
+
+```bash
+java PlatformInfo
+```
+
+The program displayed:
+
+```text
+Java Version      : <Java version>
+Operating System  : <OS name>
+Processors        : <processor count>
+Maximum Heap      : <maximum heap>
+Free Heap         : <free heap>
+```
+
+### Bytecode Inspection
+
+Command:
+
+```bash
+javap -c PlatformInfo
+```
+
+The command displayed the JVM bytecode instructions generated for the `main()` method.
+
+### Class Loading
+
+Command:
+
+```bash
+java -verbose:class PlatformInfo
+```
+
+This displayed the classes loaded by the JVM during program execution.
+
+## Agile/Scrum Output
+
+The Scholarship Management Portal functional requirements were converted into 8 user stories.
+
+Story points were assigned based on the estimated complexity of each story.
+
+A Definition of Done was also prepared for completing user stories.
+
+## Evidence
+
+Add the following screenshots to this folder if required:
+
+```text
+1. Program execution from terminal
+2. javap -c PlatformInfo output
+3. java -verbose:class output
+4. GitHub Projects/Jira backlog showing 8 user stories
+```
+
+## Result
+
+The Java program was compiled and executed from the terminal. JVM bytecode and class loading were inspected. The Scholarship Management Portal requirements were organized as Agile user stories with story-point estimates and a Definition of Done.
