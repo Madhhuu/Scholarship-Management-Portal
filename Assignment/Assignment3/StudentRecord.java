@@ -21,6 +21,16 @@ public class StudentRecord {
         }
     }
 
+    // Method to search student by ID
+    static Student findStudent(List<Student> students, int id) {
+        for (Student student : students) {
+            if (student.id == id) {
+                return student;
+            }
+        }
+        return null;
+    }
+
     public static void main(String[] args) {
 
         List<Student> students = new ArrayList<>();
@@ -31,8 +41,20 @@ public class StudentRecord {
 
         System.out.println("Student Record Application");
 
+        // Display all students
         for (Student student : students) {
             System.out.println(student);
+        }
+
+        // Search student by ID
+        System.out.println("\nSearch Result:");
+
+        Student result = findStudent(students, 102);
+
+        if (result != null) {
+            System.out.println(result);
+        } else {
+            System.out.println("Student not found");
         }
     }
 }
