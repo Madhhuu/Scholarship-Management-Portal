@@ -1,1 +1,1 @@
-Student Record Application
+Student Information System
