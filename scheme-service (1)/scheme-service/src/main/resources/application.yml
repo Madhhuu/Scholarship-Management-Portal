@@ -1,0 +1,21 @@
+
+spring:
+  application:
+    name: scheme-service
+
+  profiles:
+    default: dev
+
+server:
+  port: 8081
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+info:
+  app:
+    name: Scholarship Scheme Service
+    description: Scheme management microservice

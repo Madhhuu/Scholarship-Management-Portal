@@ -1,0 +1,8 @@
+
+server:
+  port: 8082
+
+scholarship:
+  service-name: scheme-service
+  max-schemes-per-page: 20
+  support-email: support@scholarship.com
